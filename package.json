@@ -15,6 +15,7 @@
     "@modelcontextprotocol/server": "^2.3.1",
     "agents": "^0.28.1",
     "astro": "^7.4.12",
+    "cross-spawn": "^7.1.2",
     "jose": "^6.2.12",
     "zod": "^4.6.7"
   },
