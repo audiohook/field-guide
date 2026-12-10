@@ -1,16 +1,17 @@
 # Sales-to-CS Handoff
 
-> **Department / Section**: 03-sales (with 04-customer-success)  
+> **Department / Section**: 03-sales (Collaborative with 04-customer-success)  
 > **Process Owner (Accountability Seat)**: Head of Sales / Director of Client Success  
-> **Target Audience (Who Follows It)**: SAEs, Director of Client Success, CSMs, CSEs  
-> **Trigger / Cadence**: Contract Signed  
-> **Last Reviewed**: 2026-10-08
+> **Target Audience (Who Follows It)**: SAEs, Director of Client Success, CSMs, Client Success Engineers  
+> **Trigger / Cadence**: Triggered When Required Paperwork Is Executed (Contract Signed)  
+> **Last Reviewed**: 2026-10-08  
+> **Source**: *Audiohook Sales Pipeline Asana Workflow* §§34–45 + *Onboarding Overview Asana Workflow* §§4–7
 
 ---
 
 ## 1. Purpose & Outcome (Definition of Done)
-- **Purpose**: Flip ownership of the **same** parent task from Sales to Client Success in one business day.
-- **Definition of Done**: CSM owns the task, advertiser account exists, client introduction sent, onboarding call scheduled.
+- **Purpose**: Transfer the same Asana parent task from Sales ownership into Client Success onboarding so the client experiences one continuous lifecycle, not a restart.
+- **Definition of Done**: Contract is signed; parent task is in **Contract Signed** and multi-homed into Onboarding Overview → **New Contract Assignment**; CSM is assigned and owns the parent task; advertiser account exists; SAE has introduced the CSM; stage can move to **In Onboarding** for Sales completion (parent task remains open).
 
 ---
 
@@ -22,13 +23,18 @@
 
 ## 3. Core Steps (The 20/80 Flow)
 
-Use the [Contract Signed Handoff checklist](../09-sop-library/checklists/contract-signed-handoff.md).
+Execute with the [Contract Signed Handoff checklist](../09-sop-library/checklists/contract-signed-handoff.md).
 
-1. **Sign & attach** paperwork; Clarify = Closed-Won.
-2. **Confirm automations** multi-homed the task into Onboarding Overview (and tracking/billing routes).
-3. **Assign CSM** — ownership transfers; CSE creates advertiser account.
-4. **Introduce** — SAE emails client; CSM replies and schedules the onboarding call.
-5. **Sales done, task open** — SAE stops active work; parent task continues into [Client Onboarding](../04-customer-success/client-onboarding.md).
+1. **Execute Paperwork → Contract Signed**: SAE completes the Insertion Order and any billing-dependent addenda. Once executed, the parent task advances to **Contract Signed**. Attach signed documentation to the client record. Update Clarify to Closed-Won.
+2. **Keep One Parent Task (Automatic Routing)**: Do not create a new brand task. Automations multi-home the existing parent into:
+   * **Onboarding Overview → New Contract Assignment**
+   * **Direct Tracking Onboarding** (and/or other tracking routes from custom fields)
+   * Affiliate Platform Onboarding → Collect Info when applicable
+   * Billing triggers (e.g., credit-card email) when applicable
+   * Incrementality queue as configured
+3. **Account Creation & Internal Announcement**: Client Success Engineering creates the advertiser account (Advertiser ID, UUID, related identifiers). Internal contract announcement / 90 Headlines run as configured.
+4. **Assign CSM & Transfer Ownership**: Director of Client Success assigns a CSM. Parent-task ownership transfers from SAE to the assigned CSM. The CSM is the master owner across the ecosystem; specialists keep their own subtasks.
+5. **Introduce the CSM → In Onboarding**: SAE sends the client introduction. CSM replies and schedules the onboarding call. Sales stage moves to **In Onboarding**; SAE active work is complete. The parent task stays open for downstream Client Success work — do not mark it complete.
 
 ---
 
@@ -36,9 +42,10 @@ Use the [Contract Signed Handoff checklist](../09-sop-library/checklists/contrac
 
 | Condition / Trigger | Escalation Path | Notification Channel |
 | :--- | :--- | :--- |
-| No CSM in 1 business day | Director of Client Success | `#revops` + Asana |
-| No advertiser account before tracking work | CSE | Asana + Slack |
-| Duplicate brand task | Merge into questionnaire / continuing parent | Asana comments |
+| Questionnaire created a second brand task | Merge the prior task into the questionnaire-generated task | Asana comments on both tasks |
+| CSM not assigned within 1 business day of signature | Escalate to Director of Client Success | Slack `#revops` and Asana assignment task |
+| Advertiser account not created before tracking routing | Escalate to Client Success Engineering | Asana tracking subtask + Slack |
+| Critical campaign assets delayed after handoff | CSM follows [Client Onboarding](../04-customer-success/client-onboarding.md) | Asana + SAE re-engagement |
 
 ---
 
