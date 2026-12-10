@@ -33,7 +33,7 @@
    * Document promotional terms / accommodations and send details to Accounting; apply applicable credits.
    * If Everflow Pay is used and payment requests are not automatic, create the recurring payment-request reminder.
 4. **Pacing and Attribution Checks (T+4 / T+24 Hours)**: Confirm the DSP is winning impressions (win rate, eCPM, audio completion). Verify first attributed listens and conversion events. Escalate zero impressions after 2 hours via [Ad Ops Troubleshooting](../05-ad-operations/troubleshooting.md).
-5. **Move to In Testing → Hold Until Incrementality Complete**: After Take Live subtasks complete, move the parent task to **In Testing**. Set Account Status = Live and Launch Date. Notify Accounting of affiliate-platform billing if applicable. One week after launch, check campaign volumes. Remain In Testing while Incrementality progresses. **Complete the parent task only after Incrementality Testing is complete** — not at go-live.
+5. **Move to In Testing → Hold Until Incrementality Complete**: After Take Live subtasks complete, move the parent task to **In Testing**. Set Account Status = Live and Launch Date. Notify Accounting of affiliate-platform billing if applicable. One week after launch, check campaign volumes. Remain In Testing while Incrementality progresses. Follow [In Testing → Complete checklist](../09-sop-library/checklists/in-testing-complete.md). **Complete the parent task only after Incrementality Testing is complete** — not at go-live.
 
 ---
 
@@ -50,8 +50,7 @@
 ---
 
 ## 5. Related SOPs & Checklists
-* [Take-Live Readiness Checklist](../09-sop-library/checklists/take-live-readiness.md)
-* [Asana Sales → Onboarding → Launch Workflow](../09-sop-library/how-to/asana-sales-onboarding-launch.md)
+* [Take-Live Readiness](../09-sop-library/checklists/take-live-readiness.md)
+* [In Testing → Complete](../09-sop-library/checklists/in-testing-complete.md)
+* [Onboarding Stage Gates](../09-sop-library/checklists/onboarding-gates.md)
 * [Client Onboarding](./client-onboarding.md)
-* [Campaign Setup & QA](../05-ad-operations/qa.md)
-* [Operational Troubleshooting](../05-ad-operations/troubleshooting.md)

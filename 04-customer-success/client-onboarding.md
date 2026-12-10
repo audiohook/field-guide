@@ -4,14 +4,14 @@
 > **Process Owner (Accountability Seat)**: Director of Client Success / Head of Customer Success  
 > **Target Audience (Who Follows It)**: CSMs, Client Success Engineers (CSEs), Creative, Billing / Affiliate specialists  
 > **Trigger / Cadence**: Triggered Immediately After Contract Signed (Onboarding Overview → New Contract Assignment)  
-> **Last Reviewed**: 2026-10-08  
+> **Last Reviewed**: 2026-10-14  
 > **Source**: *Audiohook Onboarding Overview Asana Workflow* (CURRENT, last updated 2026-09-22)
 
 ---
 
 ## 1. Purpose & Outcome (Definition of Done)
 - **Purpose**: Move a newly contracted brand from Sales through onboarding on one Asana parent task until all launch dependencies are satisfied and the parent task reaches **Take Live**.
-- **Definition of Done**: Onboarding call complete; client Asana project created; billing, tracking, creative, and account configuration dependencies satisfied; parent task at **Take Live**. Campaign activation itself is [Campaign Launch](./campaign-launch.md).
+- **Definition of Done**: Onboarding call complete; client Asana project created; billing, tracking, creative, Incrementality Testing setup, and account configuration dependencies satisfied; parent task at **Take Live**. Campaign activation itself is [Campaign Launch](./campaign-launch.md).
 
 ---
 
@@ -24,6 +24,8 @@
 ---
 
 ## 3. Core Steps (The 20/80 Flow)
+
+Execute with the [Onboarding Stage Gates checklist](../09-sop-library/checklists/onboarding-gates.md).
 
 ### Onboarding Overview Kanban
 
@@ -43,7 +45,8 @@ Canceled exists for clients whose onboarding ends before launch.
    * **Account / UI**: Configure campaign settings in the Audiohook UI as required.
    * **Referral**: If from a referral partner, leadership confirms referral reporting.
    * **Clarify**: Keep the client record accurate through onboarding.
-5. **Confirm Readiness for Take Live**: Creative completion alone is not enough. Advance only when tracking, billing, affiliate setup, creative, account configuration, required onboarding actions, and client readiness are all satisfied. Use the [Take-Live Readiness Checklist](../09-sop-library/checklists/take-live-readiness.md), then execute [Campaign Launch](./campaign-launch.md).
+5. **Set up Incrementality Testing**: Follow [Incrementality Testing setup](../09-sop-library/how-to/incrementality-testing-setup.md). Phase 1 GEOs are chosen before launch. Shopify advertisers get a cleaned historical sales file first. Advertising runs only in the selected treatment states until testing ends.
+6. **Confirm Readiness for Take Live**: Creative completion alone is not enough. Advance only when tracking, billing, affiliate setup, creative, account configuration, required onboarding actions, and client readiness are all satisfied. Use the [Take-Live Readiness Checklist](../09-sop-library/checklists/take-live-readiness.md), then execute [Campaign Launch](./campaign-launch.md).
 
 ---
 
@@ -61,10 +64,9 @@ Canceled exists for clients whose onboarding ends before launch.
 ---
 
 ## 5. Related SOPs & Checklists
-* [Asana Sales → Onboarding → Launch Workflow](../09-sop-library/how-to/asana-sales-onboarding-launch.md)
-* [Take-Live Readiness Checklist](../09-sop-library/checklists/take-live-readiness.md)
-* [Sales-to-CS Handoff](../03-sales/handoffs.md)
+* [Onboarding Stage Gates](../09-sop-library/checklists/onboarding-gates.md)
+* [Take-Live Readiness](../09-sop-library/checklists/take-live-readiness.md)
+* [Contract Signed Handoff](../09-sop-library/checklists/contract-signed-handoff.md)
+* [Incrementality Testing setup](../09-sop-library/how-to/incrementality-testing-setup.md)
 * [Campaign Launch](./campaign-launch.md)
-* [Campaign Setup & Trafficking](../05-ad-operations/campaign-setup.md)
-* [Tracking & Pixel Implementation](../05-ad-operations/tracking.md)
-* [Creative Management](../05-ad-operations/creative.md)
+* [Creative Production](../12-creative/creative-production.md)

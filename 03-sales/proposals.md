@@ -24,6 +24,8 @@
 
 ## 3. Core Steps (The 20/80 Flow)
 
+Follow the Proposal Building → Contracting sections of [Sales Pipeline Stage Gates](../09-sop-library/checklists/sales-pipeline-gates.md).
+
 1. **Enter Proposal Building**: After Data Collection completes, Asana moves the parent task here. SAE builds from the standard proposal template using questionnaire + discovery notes ([Proposal Building SOP](../09-sop-library/how-to/proposal-building.md)).
 2. **Generate Phase 1 GEOs & Validate Fields**: Produce Phase 1 geography targeting. Resolve configuration conflicts and complete proposal-building field validation so downstream automations will route correctly.
 3. **Attach Required Parent-Task Links**: Proposal Deck, Executive Summary, and Creative Brief must be linked on the parent task before Leadership Review can complete.
@@ -44,7 +46,9 @@
 
 ---
 
-## 5. Related Links
+## 5. Related SOPs & Checklists
+* [Sales Pipeline Stage Gates](../09-sop-library/checklists/sales-pipeline-gates.md)
+* [Contract Signed Handoff](../09-sop-library/checklists/contract-signed-handoff.md)
 * [Sales Process Overview](./sales-process.md)
 * [CRM Hygiene & Pipeline](./crm.md)
 * [Proposal Building SOP](../09-sop-library/how-to/proposal-building.md)

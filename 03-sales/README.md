@@ -6,9 +6,11 @@ This section outlines the Audiohook revenue engine: how we prospect, qualify, pr
 
 **Authoritative Asana source:** *Audiohook Sales Pipeline Asana Workflow* (CURRENT) inside the Audiohook Asana Operating Model.
 
+**How to follow this section:** read the short core process, then execute the checklist for your Asana stage. Deep Asana reference stays in the operating-model Google Doc.
+
 ---
 
-## Documents & Core Processes
+## Core processes (EOS 20/80)
 
 * **[Sales Process Overview](./sales-process.md)**: Asana Kanban lifecycle from lead entry through Contract Signed and In Onboarding.
 * **[Lead Qualification & ICP](./qualification.md)**: SQL / ICP criteria for qualifying audio advertising opportunities.
@@ -22,6 +24,7 @@ This section outlines the Audiohook revenue engine: how we prospect, qualify, pr
 * [Discovery Call](../09-sop-library/how-to/discovery-call.md)
 * [Proposal Building](../09-sop-library/how-to/proposal-building.md)
 
----
+## Checklists (Followed by All)
 
-*To propose updates to any document in this folder, click into the file, select the pencil icon, make your changes, and submit a pull request.*
+* [Sales Pipeline Stage Gates](../09-sop-library/checklists/sales-pipeline-gates.md)
+* [Contract Signed Handoff](../09-sop-library/checklists/contract-signed-handoff.md)

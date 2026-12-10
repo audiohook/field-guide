@@ -3,7 +3,7 @@
 > **Department / Section**: 03-sales  
 > **Process Owner (Accountability Seat)**: Head of Sales / Revenue Ops  
 > **Target Audience (Who Follows It)**: All Sales Team Members  
-> **Trigger / Cadence**: Daily Updates; Inspected Weekly at Sales L10  
+> **Trigger / Cadence**: Daily Updates; inspected weekly at Sales L10; update Clarify when Asana stage changes  
 > **Last Reviewed**: 2026-10-08  
 > **Source**: *Audiohook Sales Pipeline Asana Workflow* + Clarify sync standards
 
@@ -24,7 +24,7 @@
 
 ## 3. Standard Stages (Asana ↔ Clarify)
 
-Asana owns operational stage. Clarify owns forecast probability and reporting. Update Clarify when the Asana stage changes.
+Asana owns operational stage. Clarify owns forecast probability and reporting. Advance the parent task using [Sales Pipeline Stage Gates](../09-sop-library/checklists/sales-pipeline-gates.md); update Clarify when the Asana stage changes.
 
 | Asana Kanban Stage | Clarify Stage (recommended) | Exit Criteria |
 | :--- | :--- | :--- |
@@ -61,7 +61,16 @@ Asana owns operational stage. Clarify owns forecast probability and reporting. U
 
 ---
 
-## 5. Related Links
+## 5. Exceptions & Escalations
+
+| Condition / Trigger | Escalation Path | Notification Channel |
+| :--- | :--- | :--- |
+| Asana and Clarify disagree > 1 business day | RevOps cleans up in L10 | Sales L10 + Asana |
+
+---
+
+## 6. Related Links
 * [Sales Process Overview](./sales-process.md)
 * [Sales-to-CS Handoff](./handoffs.md)
+* [Sales Pipeline Stage Gates](../09-sop-library/checklists/sales-pipeline-gates.md)
 * [Asana Sales → Onboarding → Launch Workflow](../09-sop-library/how-to/asana-sales-onboarding-launch.md)

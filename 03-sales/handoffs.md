@@ -16,13 +16,14 @@
 ---
 
 ## 2. Key Measurables (KPIs)
-* **Handoff SLA**: CSM assigned and client introduction sent within 1 business day of contract signature.
-* **Parent-Task Continuity**: 100% of closed-won brands continue on the existing Asana parent task (questionnaire merge is the only allowed exception).
-* **Cadence Check**: Reviewed weekly in the Sales & RevOps L10.
+* **Handoff SLA**: CSM assigned + introduction within 1 business day.
+* **Continuity**: 100% keep the existing parent task (questionnaire merge only exception).
 
 ---
 
 ## 3. Core Steps (The 20/80 Flow)
+
+Execute with the [Contract Signed Handoff checklist](../09-sop-library/checklists/contract-signed-handoff.md).
 
 1. **Execute Paperwork → Contract Signed**: SAE completes the Insertion Order and any billing-dependent addenda. Once executed, the parent task advances to **Contract Signed**. Attach signed documentation to the client record. Update Clarify to Closed-Won.
 2. **Keep One Parent Task (Automatic Routing)**: Do not create a new brand task. Automations multi-home the existing parent into:
@@ -49,7 +50,6 @@
 ---
 
 ## 5. Related SOPs & Checklists
-* [Asana Sales → Onboarding → Launch Workflow](../09-sop-library/how-to/asana-sales-onboarding-launch.md)
-* [Take-Live Readiness Checklist](../09-sop-library/checklists/take-live-readiness.md)
+* [Contract Signed Handoff](../09-sop-library/checklists/contract-signed-handoff.md)
+* [Onboarding Stage Gates](../09-sop-library/checklists/onboarding-gates.md)
 * [Client Onboarding](../04-customer-success/client-onboarding.md)
-* [Campaign Setup & Trafficking](../05-ad-operations/campaign-setup.md)

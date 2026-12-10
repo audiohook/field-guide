@@ -1,4 +1,4 @@
-# How To: Run Sales → Onboarding → Launch in Asana
+# How To: Asana pointer for Sales → Onboarding → Launch
 
 > **Department / Section**: 09-sop-library / how-to  
 > **Supports**: [Sales Process](../../03-sales/sales-process.md), [Sales-to-CS Handoff](../../03-sales/handoffs.md), [Client Onboarding](../../04-customer-success/client-onboarding.md), [Campaign Launch](../../04-customer-success/campaign-launch.md)  
@@ -7,9 +7,11 @@
 
 This SOP is the Asana operating detail behind those core processes. It stays faithful to the current-state Revenue Lifecycle documentation. Granular Creative, Tracking, Incrementality, and Affiliate project docs remain authoritative for their specialized workflows.
 
+Day-to-day work lives in the **checklists**, not in this page. Use this for the mental model and where to click conceptually.
+
 ---
 
-## Systems of record
+## Rules that never change
 
 | System | Role |
 | :--- | :--- |
@@ -19,9 +21,15 @@ This SOP is the Asana operating detail behind those core processes. It stays fai
 | **Slack** | Team-wide communication, including campaign-live announcements. |
 | **Stripe / affiliate platforms** | Billing execution based on custom fields. |
 
+1. **One parent task** per brand from lead through Incrementality completion (questionnaire merge is the only duplicate fix).
+2. **Multi-home** into specialist projects; do not copy the parent.
+3. **Asana = action**, **Clarify = forecast**. Update Clarify when Asana moves.
+4. **Due dates = expected completion**, kept honest by the assignee.
+5. **Do not complete the parent task** at Sales handoff or at go-live — only after Incrementality Testing.
+
 ---
 
-## Parent-task rule
+## Stage maps
 
 Keep **one continuous parent task** for the brand from lead through Incrementality completion whenever possible.
 
@@ -42,6 +50,8 @@ Lead Entry → SQL → Discovery / Meeting Booked → Data Collection
 ```
 
 Alternate: **Purgatory** (future follow-up) · **Disqualified** (lifecycle ends). No Canceled stage in Sales.
+
+Checklist: [Sales Pipeline Stage Gates](../checklists/sales-pipeline-gates.md) → [Contract Signed Handoff](../checklists/contract-signed-handoff.md)
 
 ### Entry paths
 
@@ -84,6 +94,8 @@ New Contract Assignment → Setup and Intro → Call Pending
 
 Alternate: **Canceled** (onboarding terminated before launch; update Clarify).
 
+Checklists: [Onboarding Stage Gates](../checklists/onboarding-gates.md) → [Take-Live Readiness](../checklists/take-live-readiness.md) → [In Testing → Complete](../checklists/in-testing-complete.md)
+
 ### Stage notes
 
 * **New Contract Assignment**: CSM assignment + ownership transfer; parallel billing / tracking / affiliate / incrementality / referral routing from custom fields.
@@ -96,9 +108,9 @@ Alternate: **Canceled** (onboarding terminated before launch; update Clarify).
 
 ---
 
-## Ownership after assignment
+## Who owns what (after CSM assignment)
 
-| Work | Typical owner |
+| Work | Owner |
 | :--- | :--- |
 | Master parent task (post-assignment) | Assigned CSM |
 | Sales handoff / client introduction | SAE |
@@ -111,7 +123,7 @@ Alternate: **Canceled** (onboarding terminated before launch; update Clarify).
 
 ---
 
-## Related core processes
+## Full reference
 
 * [Sales Process Overview](../../03-sales/sales-process.md)
 * [CRM Hygiene & Pipeline](../../03-sales/crm.md)
@@ -120,3 +132,4 @@ Alternate: **Canceled** (onboarding terminated before launch; update Clarify).
 * [Campaign Launch](../../04-customer-success/campaign-launch.md)
 * [Discovery Call SOP](./discovery-call.md)
 * [Proposal Building SOP](./proposal-building.md)
+* [Audiohook Asana Operating Model](./asana-operating-model.md) — authoritative deep documentation (Sales Pipeline, Onboarding Overview, Tracking, Incrementality, and every other Revenue tab). Put process changes into the checklists first.

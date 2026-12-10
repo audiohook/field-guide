@@ -19,13 +19,14 @@
 * **Stage Accuracy**: 100% of active opportunities sit in the correct Asana Kanban stage with a clear SAE owner.
 * **Clarify Sync**: Clarify stage and next step updated at every major Asana stage change (especially Contract Signed).
 * **Handoff Continuity**: 100% of closed-won brands continue on the existing parent task (questionnaire merge is the only allowed exception).
+* **Handoff SLA**: CSM introduction within 1 business day of signature.
 * **Cadence Check**: Reviewed weekly in the Sales & RevOps L10.
 
 ---
 
 ## 3. Core Steps (The 20/80 Flow)
 
-Asana is the system of action. Clarify is the CRM / funnel reporting system. Keep both current.
+Execute gate criteria with the [Sales Pipeline Stage Gates checklist](../09-sop-library/checklists/sales-pipeline-gates.md). Asana is the system of action. Clarify is the CRM / funnel reporting system. Keep both current.
 
 ### Forward lifecycle (Sales Pipeline Kanban)
 
@@ -54,10 +55,13 @@ Alternate paths: **Purgatory** (timing not right — future follow-up) and **Dis
 | Not viable / Sales Qualified = No | Disqualified; update Clarify; Sales lifecycle ends | Asana + Clarify |
 | Custom pricing below floor or non-standard terms | Head of Sales / Legal | Slack `#sales-leadership` |
 | Questionnaire created a second brand task | Merge older task into questionnaire task | Asana comments on both |
+| Legal redlines | Integrator / Legal | Legal review |
 
 ---
 
 ## 5. Related SOPs & Checklists
+* [Sales Pipeline Stage Gates](../09-sop-library/checklists/sales-pipeline-gates.md)
+* [Contract Signed Handoff](../09-sop-library/checklists/contract-signed-handoff.md)
 * [Lead Qualification](./qualification.md)
 * [CRM Hygiene & Pipeline](./crm.md)
 * [Proposals & Contracting](./proposals.md)

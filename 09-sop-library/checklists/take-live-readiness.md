@@ -3,10 +3,10 @@
 > **Department / Section**: 09-sop-library / checklists  
 > **Supports**: [Client Onboarding](../../04-customer-success/client-onboarding.md), [Campaign Launch](../../04-customer-success/campaign-launch.md)  
 > **Owner**: Assigned CSM  
-> **Last Reviewed**: 2026-10-08  
+> **Last Reviewed**: 2026-10-14  
 > **Source**: *Onboarding Overview Asana Workflow* — Take Live / In Testing standards
 
-Do not move the Asana parent task to **Take Live** or activate the campaign until every item below is complete or explicitly marked N/A.
+Do not activate until every item is complete or N/A. Then run launch actions and continue on [In Testing → Complete](./in-testing-complete.md).
 
 ---
 
@@ -30,7 +30,8 @@ Do not move the Asana parent task to **Take Live** or activate the campaign unti
 ## Billing
 
 - [ ] Billing method matches Asana custom fields
-- [ ] Direct CC: Stripe card on file
+- [ ] Direct CC: Stripe card on file (required before launch; see [Customer Acceptance](../../08-finance/customer-acceptance.md))
+- [ ] Net 30 → credit application approved by Finance
 - [ ] Affiliate billing: program terms created and specialist-approved
 - [ ] Affiliate reporting + direct billing: **$0 CPA / $0 reporting terms** confirmed
 - [ ] Referral partner (if any) recorded in referral reporting
@@ -38,9 +39,15 @@ Do not move the Asana parent task to **Take Live** or activate the campaign unti
 
 ## Tracking
 
-- [ ] Parent task multi-homed into the correct tracking-onboarding project(s)
-- [ ] Pixel, Shopify, S2S, Universal Tag, and/or affiliate tracking subtasks complete
-- [ ] Test conversions visible before first bid
+- [ ] Multi-homed into correct tracking project(s)
+- [ ] Implementation subtasks complete
+- [ ] Test conversions visible
+
+## Incrementality
+
+- [ ] [Incrementality Testing setup](../how-to/incrementality-testing-setup.md) complete
+- [ ] Phase 1 GEOs recorded on the parent task
+- [ ] Shopify historical sales file cleaned and supplied, or N/A
 
 ## Creative
 
@@ -49,7 +56,7 @@ Do not move the Asana parent task to **Take Live** or activate the campaign unti
 - [ ] Launch audio (and companion assets, if any) complete and approved
 - [ ] Creative complete ≠ skipped other dependencies above
 
-## Launch communications (after activation)
+## After you activate (then leave this checklist)
 
 - [ ] Campaign launched in Audiohook UI; line items bidding
 - [ ] Campaign-live email sent to the client
@@ -58,7 +65,7 @@ Do not move the Asana parent task to **Take Live** or activate the campaign unti
 - [ ] Everflow Pay recurring payment request set (or N/A)
 - [ ] Account Status = Live; Launch Date set
 - [ ] Accounting notified of affiliate-platform billing if applicable
-- [ ] Parent task moved to **In Testing**
+- [ ] Parent task moved to **In Testing**; open [In Testing → Complete](./in-testing-complete.md)
 - [ ] Incrementality advanced from queue into active testing
 - [ ] One-week volume check scheduled / completed
 - [ ] Parent task left open until Incrementality Testing is complete
