@@ -6,6 +6,7 @@ This section covers human resources, talent operations, compensation benchmarks,
 
 ## Documents & Core Processes
 
+* **[Employee Handbook](./employee-handbook.md)**: Official Audiohook Employee Handbook, revised November 2026.
 * **[Hiring Process & Rubrics](./hiring.md)**: Tactical recruiting steps, candidate evaluation rubrics, and interview scoring. *(See also [Company Hiring Philosophy](../01-company/hiring.md))*
 * **[Onboarding Logistics](./onboarding.md)**: Hardware provisioning, benefits enrollment, system access, and HR setup. *(See also [Company Onboarding](../01-company/onboarding.md))*
 * **[Compensation Framework](./compensation.md)**: Salary philosophy, market benchmarking, equity, and variable compensation models.
