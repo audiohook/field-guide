@@ -42,19 +42,19 @@ Welcome to the **Audiohook Company Operator's Manual**. This repository serves a
 * [Company Policies](./02-people/policies.md) — PTO, remote work, equipment, and conduct
 
 ### [03. Sales](./03-sales/README.md)
-*Revenue generation — short EOS processes + Asana stage-gate checklists.*
-* [Sales Process](./03-sales/sales-process.md) — Five-step lifecycle; execute via stage-gate checklist
-* [Qualification](./03-sales/qualification.md) — Shopify ICP, 250 weekly conversions, and SQO / LQO gates
-* [CRM Hygiene & Pipeline](./03-sales/crm.md) — Clarify mirrors Asana
-* [Proposals & Contracting](./03-sales/proposals.md) — Leadership gate, client validation, IO
-* [Sales-to-CS Handoff](./03-sales/handoffs.md) — Contract Signed ownership flip (checklist-driven)
+*Revenue generation, pipeline management, and closing flows — aligned to the Asana Sales Pipeline.*
+* [Sales Process](./03-sales/sales-process.md) — Asana Kanban lifecycle from lead entry through Contract Signed
+* [Qualification](./03-sales/qualification.md) — Ideal Customer Profile (ICP), SQL criteria, and SQO / LQO gates
+* [CRM Hygiene & Pipeline](./03-sales/crm.md) — Asana ↔ Clarify stage map, deal tracking, and data standards
+* [Proposals & Contracting](./03-sales/proposals.md) — Proposal Building, Leadership Review, client review, and IO execution
+* [Sales-to-CS Handoff](./03-sales/handoffs.md) — Contract Signed, one Asana parent task, CSM assignment, and client introduction
 * [Sales Pipeline Stage Gates](./09-sop-library/checklists/sales-pipeline-gates.md) · [Contract Signed Handoff](./09-sop-library/checklists/contract-signed-handoff.md)
 
 ### [04. Client Success](./04-customer-success/README.md)
-*Onboarding and launch — short EOS processes + stage-gate checklists.*
-* [Client Onboarding](./04-customer-success/client-onboarding.md) — Own → call → clear dependencies, including Incrementality setup → Take Live
-* [Campaign Launch](./04-customer-success/campaign-launch.md) — Activate, notify, hold until Incrementality completes
-* [Campaign Optimization](./04-customer-success/optimization.md) — Weekly funnel metrics check, then budget and targeting changes
+*Account onboarding, campaign strategy, retention, and expansion — aligned to Onboarding Overview.*
+* [Client Onboarding](./04-customer-success/client-onboarding.md) — New Contract Assignment through Campaign and Creative, Incrementality setup, to Take Live
+* [Campaign Launch](./04-customer-success/campaign-launch.md) — Take Live activation, notices, In Testing, complete after Incrementality
+* [Campaign Optimization](./04-customer-success/optimization.md) — Performance analysis, budget reallocation, and targeting tweaks
 * [Client Reporting & QBRs](./04-customer-success/reporting.md) — Reporting cadence, dashboards, and review decks
 * [Escalations & At-Risk Accounts](./04-customer-success/escalations.md) — Early warning triggers and account recovery playbooks
 * [Restarting a Churned Client](./04-customer-success/restarting-churned-client.md) — Whether a former client should come back, and on what terms
@@ -100,7 +100,7 @@ Welcome to the **Audiohook Company Operator's Manual**. This repository serves a
 ### [09. SOP Library](./09-sop-library/README.md)
 *Checklists are the Followed-by-All execution layer; how-tos are pointers and deep tool help.*
 * [Checklists](./09-sop-library/checklists/README.md) — Sales/onboarding/launch stage gates and Take-Live readiness
-* [How-To Guides](./09-sop-library/how-to/README.md) — Asana pointer, Field Guide MCP, and other tool guides
+* [How-To Guides](./09-sop-library/how-to/README.md) — Asana lifecycle, discovery call, proposal building, Field Guide MCP, and other tool guides
 
 ### [10. Supply](./10-supply/README.md)
 *Relationships with content creators and networks that provide ad inventory.*
